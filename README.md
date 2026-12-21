@@ -46,7 +46,7 @@
     <img src="https://img.shields.io/badge/Cybersecurity%20Blog-FF5722?style=for-the-badge&logo=rss&logoColor=white"/>
   </a>
   &nbsp;
-  <a href="mailto:nattochakma29@gmail.com">
+  <a href="https://github.com/NATTOMR">
     <img src="https://img.shields.io/badge/Email-007EC6?style=for-the-badge&logo=gmail&logoColor=white"/>
   </a>
 </p>
