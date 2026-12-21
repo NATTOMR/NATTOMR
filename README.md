@@ -42,6 +42,10 @@
     <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=firefoxbrowser"/>
   </a>
   &nbsp;
+  <a href="https://nattomr.github.io/cybersecurity-blog/">
+    <img src="https://img.shields.io/badge/Cybersecurity%20Blog-FF5722?style=for-the-badge&logo=rss&logoColor=white"/>
+  </a>
+  &nbsp;
   <a href="mailto:nattochakma29@gmail.com">
     <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail"/>
   </a>
