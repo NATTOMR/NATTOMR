@@ -106,7 +106,7 @@ A recent **Computer Science & Engineering Graduate (2026)** and dedicated **Cybe
   <img src="https://img.shields.io/badge/Windows_11-0078D4?style=flat&logo=windows11&logoColor=white" height="22"/>
   <img src="https://img.shields.io/badge/MITRE_ATT%26CK-A6192E?style=flat&logoColor=white" height="22"/>
 </p>
-<p>🔗 <b>Repository:</b> <a href="https://github.com/NATTOMR/Design-and-Implementation-of-a-Wazuh-Based-SOC-Home-Lab-for-Attack-Detection-and-Log-Analysis" style="background-color: black; color: white; padding: 8px 16px; text-decoration: none; border-radius: 4; margin: 2px; display: inline-block;">Repository</a></p>
+<p>🔗 <b>Repository:</b> <a href="https://github.com/NATTOMR/Design-and-Implementation-of-a-Wazuh-Based-SOC-Home-Lab-for-Attack-Detection-and-Log-Analysis" style="background-color: black; color: white; padding: 8px 16px; text-decoration: none; border-radius: 4; margin: 2px; display: inline-block;">View project</a></p>
 </td>
 </tr>
 </table>
@@ -125,7 +125,7 @@ A recent **Computer Science & Engineering Graduate (2026)** and dedicated **Cybe
   <img src="https://img.shields.io/badge/Geo--IP-00897B?style=flat&logoColor=white" height="22"/>
   <img src="https://img.shields.io/badge/Linux_SSH-F05032?style=flat&logoColor=white" height="22"/>
 </p>
-<p>🔗 <b>Repository:</b> <a href="https://github.com/NATTOMR/Linux-SSH-Attack-Monitoring-Splunk-SIEM-Lab" style="background-color: black; color: white; padding: 8px 16px; text-decoration: none; border-radius: 4; margin: 2px; display: inline-block;">Repository</a></p>
+<p>🔗 <b>Repository:</b> <a href="https://github.com/NATTOMR/Linux-SSH-Attack-Monitoring-Splunk-SIEM-Lab" style="background-color: black; color: white; padding: 8px 16px; text-decoration: none; border-radius: 4; margin: 2px; display: inline-block;">View project</a></p>
 </td>
 </tr>
 </table>
@@ -144,7 +144,7 @@ A recent **Computer Science & Engineering Graduate (2026)** and dedicated **Cybe
   <img src="https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white" height="22"/>
   <img src="https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white" height="22"/>
 </p>
-<p>🔗 <b>Repository:</b> <a href="https://github.com/NATTOMR/Android-Malware-Detector--My-Final-Year-Project-2026-/tree/main" style="background-color: black; color: white; padding: 8px 16px; text-decoration: none; border-radius: 4; margin: 2px; display: inline-block;">Repository</a></p>
+<p>🔗 <b>Repository:</b> <a href="https://github.com/NATTOMR/Android-Malware-Detector--My-Final-Year-Project-2026-/tree/main" style="background-color: black; color: white; padding: 8px 16px; text-decoration: none; border-radius: 4; margin: 2px; display: inline-block;">View project</a></p>
 </td>
 </tr>
 </table>
@@ -163,7 +163,7 @@ A recent **Computer Science & Engineering Graduate (2026)** and dedicated **Cybe
   <img src="https://img.shields.io/badge/Microsoft_Sentinel-0078D4?style=flat&logo=microsoftazure&logoColor=white" height="22"/>
   <img src="https://img.shields.io/badge/KQL-0078D4?style=flat&logoColor=white" height="22"/>
 </p>
-<p>🔗 <b>Repository:</b> <a href="https://github.com/NATTOMR/cloud-security-lab" style="background-color: black; color: white; padding: 8px 16px; text-decoration: none; border-radius: 4; margin: 2px; display: inline-block;">Repository</a></p>
+<p>🔗 <b>Repository:</b> <a href="https://github.com/NATTOMR/cloud-security-lab" style="background-color: black; color: white; padding: 8px 16px; text-decoration: none; border-radius: 4; margin: 2px; display: inline-block;">View project</a></p>
 </td>
 </tr>
 </table>
