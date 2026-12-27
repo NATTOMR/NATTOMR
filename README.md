@@ -105,15 +105,6 @@ A recent **Computer Science & Engineering Graduate (2026)** and dedicated **Cybe
 
 # 🚀 𝗙𝗲𝗮𝘁𝘂𝗿𝗲𝗱 𝗣𝗿𝗼𝗷𝗲𝗰𝘁𝘀
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Endpoint%20Security-00C853?style=flat" height="24"/> ➔
-  <img src="https://img.shields.io/badge/SIEM%20%2F%20SOC-005571?style=flat" height="24"/> ➔
-  <img src="https://img.shields.io/badge/Threat%20Hunting-007ACC?style=flat" height="24"/><br/>
-  ➔ <img src="https://img.shields.io/badge/Malware%20Research-8E44AD?style=flat" height="24"/> ➔
-  <img src="https://img.shields.io/badge/Cloud%20Security-FF9900?style=flat" height="24"/> ➔
-  <img src="https://img.shields.io/badge/Cloud%20SOC-E91E63?style=flat" height="24"/>
-</p>
-
 <table width="100%">
 <tr>
 <td>
