@@ -61,9 +61,27 @@ A recent **Computer Science & Engineering Graduate (2026)** and dedicated **Cybe
 * ⚡ **𝗪𝗵𝗮𝘁 𝗜 𝗔𝗺 𝗗𝗼𝗶𝗻𝗴 𝗖𝘂𝗿𝗿𝗲𝗻𝘁𝗹𝘆** — Practicing alert triage and incident response on TryHackMe, Hack The Box, and LetsDefend. Writing Python security automation scripts and developing Sigma & YARA detection rules.
 * 🎯 **𝗪𝗵𝗮𝘁 𝗜𝘀 𝗠𝘆 𝗙𝘂𝘁𝘂𝗿𝗲 𝗚𝗼𝗮𝗹** — Targeting Tier-1/Tier-2 SOC Analyst and Security Engineer roles in enterprise defense. Preparing for CompTIA Security+,and BTL1 certifications to advance in detection engineering.
 
----
+<!-- ========================================================= -->
+<!--                 PRACTICE PLATFORMS                        -->
+<!-- ========================================================= -->
 
-## 🎯 𝗖𝘂𝗿𝗿𝗲𝗻𝘁 𝗙𝗼𝗰𝘂𝘀
+## 🏆 𝗣𝗿𝗮𝗰𝘁𝗶𝗰𝗲 𝗣𝗹𝗮𝘁𝗳𝗼𝗿𝗺𝘀
+
+<p align="center">
+  <a href="https://tryhackme.com/p/NATTOMR">
+    <img src="https://img.shields.io/badge/TryHackMe-000000?style=for-the-badge&logo=tryhackme&logoColor=white"/>
+  </a>
+  &nbsp;
+  <a href="https://app.hackthebox.com/profile/NATTOMR">
+    <img src="https://img.shields.io/badge/HackTheBox-231f20?style=for-the-badge&logo=hackthebox&logoColor=white"/>
+  </a>
+  &nbsp;
+  <a href="https://app.letsdefend.io/user/NATTOMR">
+    <img src="https://img.shields.io/badge/LetsDefend-000000?style=for-the-badge&logo=letsdefend&logoColor=white"/>
+  </a>
+</p>
+
+---
 
 <p align="center">
   <img src="https://img.shields.io/badge/SOC%20Engineering-00C853?style=flat" height="28"/>
