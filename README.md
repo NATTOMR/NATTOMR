@@ -69,15 +69,15 @@ A recent **Computer Science & Engineering Graduate (2026)** and dedicated **Cybe
 
 <p align="center">
   <a href="https://tryhackme.com/p/NATTOMR">
-    <img src="https://img.shields.io/badge/TryHackMe-000000?style=for-the-badge&logo=tryhackme&logoColor=white"/>
+    <img src="https://img.shields.io/badge/TryHackMe-88CCA0?style=for-the-badge&logo=tryhackme&logoColor=black"/>
   </a>
   &nbsp;
   <a href="https://app.hackthebox.com/profile/NATTOMR">
-    <img src="https://img.shields.io/badge/HackTheBox-231f20?style=for-the-badge&logo=hackthebox&logoColor=white"/>
+    <img src="https://img.shields.io/badge/HackTheBox-FF6700?style=for-the-badge&logo=hackthebox&logoColor=white"/>
   </a>
   &nbsp;
   <a href="https://app.letsdefend.io/user/NATTOMR">
-    <img src="https://img.shields.io/badge/LetsDefend-000000?style=for-the-badge&logo=letsdefend&logoColor=white"/>
+    <img src="https://img.shields.io/badge/LetsDefend-0052CC?style=for-the-badge&logo=letsdefend&logoColor=white"/>
   </a>
 </p>
 
