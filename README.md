@@ -69,11 +69,11 @@ A recent **Computer Science & Engineering Graduate (2026)** and dedicated **Cybe
 
 <p align="center">
   <a href="https://tryhackme.com/p/NATTOMR" title="🎯 TryHackMe — Hands-on cybersecurity rooms & challenges">
-    <img src="https://img.shields.io/badge/TryHackMe-88CCA0?style=for-the-badge&logo=tryhackme&logoColor=black&label=TRYHACKME+PROFILE&labelColor=2d3436&color=88CCA0" width="220" alt="TryHackMe Profile"/>
+    <img src="https://img.shields.io/badge/TryHackMe-E10B17?style=for-the-badge&logo=tryhackme&logoColor=white&label=TRYHACKME+PROFILE&labelColor=2d3436&color=E10B17" width="220" alt="TryHackMe Profile"/>
   </a>
   &nbsp;
   <a href="https://app.hackthebox.com/profile/NATTOMR" title="🚀 Hack The Box — Labs & ranked machines">
-    <img src="https://img.shields.io/badge/HackTheBox-FF6700?style=for-the-badge&logo=hackthebox&logoColor=white&label=HACK+THE+BOX+PROFILE&labelColor=2d3436&color=FF6700" width="220" alt="Hack The Box Profile"/>
+    <img src="https://img.shields.io/badge/HackTheBox-9FEF00?style=for-the-badge&logo=hackthebox&logoColor=black&label=HACK+THE+BOX+PROFILE&labelColor=2d3436&color=9FEF00" width="220" alt="Hack The Box Profile"/>
   </a>
   &nbsp;
   <a href="https://app.letsdefend.io/user/NATTOMR" title="🛡️ LetsDefend — SOC analyst incident simulations">
